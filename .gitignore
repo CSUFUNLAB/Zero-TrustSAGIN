@@ -1,0 +1,14 @@
+*.log
+*.csv
+*.toml
+*.gif
+launch.json
+__pycache__/
+.idea/
+img/
+.DS_Store
+.pytest_cache
+base_config.toml
+.vscode
+.pt
+.pyc 
